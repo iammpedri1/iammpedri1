@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090f1f"/>
+      <stop offset="0.55" stop-color="#111827"/>
+      <stop offset="1" stop-color="#070b16"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#58A6FF" stroke-opacity="0.045"/>
+    </pattern>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.35" fill="#e9efff"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="400" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="400" rx="18" fill="url(#grid)"/>
+
+  <g opacity="0.82">
+    <path d="M55 175l35-42 58-12 30 26 50 8 34 38-16 28-44 7-26 31-54-8-26-29-41-9z" fill="url(#dots)"/>
+    <path d="M238 112l52-30 72 18 28 40-32 28-38 8-34 38-44-18-20-45z" fill="url(#dots)"/>
+    <path d="M318 232l50 12 44 55-23 65-44 16-36-39-28-45z" fill="url(#dots)"/>
+    <path d="M520 124l70-44 76 25 30 49-42 27-66 5-48 28-45-33z" fill="url(#dots)"/>
+    <path d="M615 245l65 12 31 42-18 78-60 5-42-50z" fill="url(#dots)"/>
+    <path d="M738 124l56-38 94 10 42 36-19 44-55 17-50-18-54 20z" fill="url(#dots)"/>
+    <path d="M866 210l82-25 67 31 56 6 30 33-26 35-88 10-69-32z" fill="url(#dots)"/>
+    <path d="M996 302l50-20 66 28-13 51-70 16-44-29z" fill="url(#dots)"/>
+  </g>
+
+  <g stroke="#58A6FF" stroke-opacity="0.13" fill="none">
+    <path d="M0 310C220 250 390 340 600 275S930 210 1200 270"/>
+    <path d="M0 330C250 270 430 355 650 292S960 238 1200 292"/>
+  </g>
+
+  <g filter="url(#glow)">
+    <rect x="484" y="146" width="232" height="90" rx="14" fill="#58A6FF" fill-opacity="0.12" stroke="#58A6FF" stroke-width="2"/>
+    <circle cx="518" cy="191" r="9" fill="#58A6FF"/>
+    <text x="544" y="199" fill="#F7F9FC" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700">PEDRO</text>
+    <text x="544" y="220" fill="#9BA7B8" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="2">PROJECTS</text>
+  </g>
+</svg>
