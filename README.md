@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="github-banner.png" width="280" alt="Pedro programando" />
+<img src="github-banner.svg" width="720" alt="Banner de Pedro" />
 
 # Pedro
 
-### Systems Analysis and Development Student
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=540&lines=Building+software+with+C%23+and+JavaScript;Focused+on+clean+code+and+continuous+learning;Currently+learning+Rust" alt="Typing SVG" />
+**Systems Analysis and Development Student**
 
 </div>
 
@@ -14,18 +12,18 @@
 
 Sou estudante de Análise e Desenvolvimento de Sistemas no Senai, com interesse em desenvolvimento web e desktop. Tenho experiência com aplicações CRUD, APIs e bancos de dados relacionais.
 
-Atualmente, estou aprimorando minhas práticas de programação e estudando Rust.
+Atualmente, estudo boas práticas de programação e tecnologias como Rust.
 
 ## Languages
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,js,html,css,rust&theme=dark" alt="Programming languages" />
+  <img src="https://skillicons.dev/icons?i=cs,js,html,css,rust&theme=dark" alt="Languages" />
 </div>
 
 ## Tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" alt="Development tools" />
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" alt="Tools" />
 </div>
 
 ## Get in Touch
