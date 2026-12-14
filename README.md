@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="dev-banner.jpg" width="100%" alt="Developer workspace" />
+<img src="banner-clean.jpg" width="100%" alt="Developer workspace" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=while+(alive)+%7B+code()%3B+%7D;git+commit+-m+%22feat%3A+new+project%22;Console.WriteLine(%22Hello%2C+World!%22)%3B;fn+main()+%7B+println!(%22Rust%22)%3B+%7D" alt="Typing SVG" />
 
