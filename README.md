@@ -4,15 +4,9 @@
 
 # Pedro
 
-**Systems Analysis and Development Student**
-
-</div>
-
 ## About Me
 
 Sou estudante de Análise e Desenvolvimento de Sistemas no Senai, com interesse em desenvolvimento web e desktop. Tenho experiência com aplicações CRUD, APIs e bancos de dados relacionais.
-
-Atualmente, estudo boas práticas de programação e tecnologias como Rust.
 
 ## Languages
 
@@ -26,7 +20,7 @@ Atualmente, estudo boas práticas de programação e tecnologias como Rust.
   <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" alt="Tools" />
 </div>
 
-## Get in Touch
+## 🗞️ Contact 
 
 <div align="center">
   <a href="mailto:pedroaugustope0@gmail.com"><img src="https://img.shields.io/badge/Gmail-pedroaugustope0%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
