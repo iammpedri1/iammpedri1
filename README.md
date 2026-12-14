@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="42" alt="Olá" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=180&section=header&text=Hello,%20World!&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38" width="100%" alt="Hello, World!" />
 
-# Hi there!
+<img src="github-banner-hd.png" width="190" alt="Developer" />
 
-### Análise e Desenvolvimento de Sistemas · SENAI
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+Development+Student;Building+with+C%23+and+JavaScript;Currently+learning+Rust" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=I+build+things+with+C%23+and+JavaScript;Turning+coffee+into+code;Currently+exploring+Rust" alt="Typing SVG" />
 
 </div>
 
