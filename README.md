@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="github-banner.svg" width="720" alt="Banner de Pedro" />
-
 # Pedro
 
 **Análise e Desenvolvimento de Sistemas · SENAI**
@@ -25,6 +23,16 @@ Atualmente, estou estudando Rust e aprimorando minhas habilidades de desenvolvim
 <div align="center">
   <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" alt="MySQL, Git, GitHub, Visual Studio Code" />
 </div>
+
+## Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="github-contribution-grid-snake.svg" />
+    <img alt="Cobrinha percorrendo meu gráfico de contribuições no GitHub" src="github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>
 
 ## Contact
 
