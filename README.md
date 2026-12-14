@@ -17,13 +17,13 @@ Atualmente, estou estudando Rust e aprimorando minhas habilidades de desenvolvim
 ## Languages
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,js,ts,python,rust,html,css&theme=dark" alt="C#, JavaScript, TypeScript, Python, Rust, HTML e CSS" />
+  <img src="https://skillicons.dev/icons?i=cs,js,python,rust,html,css&theme=dark" alt="C#, JavaScript, Python, Rust, HTML e CSS" />
 </div>
 
 ## Tools & Technologies
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,fastapi&theme=dark" alt="MySQL, Git, GitHub, Visual Studio Code e FastAPI" />
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" alt="MySQL, Git, GitHub, Visual Studio Code" />
 </div>
 
 ## Contact
