@@ -4,7 +4,7 @@
 
 # Olá, eu sou o Pedro 👋
 
-### Desenvolvedor em formação · C# · JavaScript · Web
+### Desenvolvedor em formação
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Desenvolvedor+em+forma%C3%A7%C3%A3o;C%23+%7C+JavaScript+%7C+MySQL;Estudando+Rust" alt="Typing SVG" />
 
