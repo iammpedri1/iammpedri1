@@ -1,45 +1,47 @@
 <div align="center">
 
-<img src="github-banner.png" width="260" alt="Pedro programando" />
+<img src="github-banner-hd.png" width="320" alt="Pedro programando" />
 
-# Olá, eu sou o Pedro 👋
+# Pedro Augusto Pereira Gomes
 
-### Desenvolvedor em formação
+### Software Developer in Training · C# · JavaScript
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Desenvolvedor+em+forma%C3%A7%C3%A3o;C%23+%7C+JavaScript+%7C+MySQL;Estudando+Rust" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Building+software+with+C%23+and+JavaScript;Focused+on+clean+code+and+continuous+learning;Currently+learning+Rust" alt="Typing SVG" />
 
 </div>
 
-## 🙋 Sobre mim
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="28" /> About Me
 
-Sou de Belo Horizonte - MG e estou em transição para a área de tecnologia. Estudo desenvolvimento de software e construo projetos para praticar lógica, POO, APIs e desenvolvimento web. Meu foco atual é **C#** e **JavaScript**, e estou aprendendo **Rust** 🦀.
+Sou desenvolvedor de software em formação, com foco em **C#** e **JavaScript**. Tenho experiência prática na construção de aplicações desktop e web, sistemas de cadastro com operações CRUD, desenvolvimento e consumo de APIs e modelagem de banco de dados relacional com **MySQL**.
 
-## 🛠️ Tecnologias e ferramentas
+Busco evoluir continuamente por meio de projetos práticos, do estudo de boas práticas de programação orientada a objetos e do aprendizado de novas tecnologias — atualmente, **Rust**.
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Toolbox.png" width="28" /> Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,js,html,css,mysql,git,github,vscode&theme=dark" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=cs,js,html,css,mysql,git,github,vscode&theme=dark" alt="Tech Stack" />
 </div>
 
 - **Linguagens:** C#, JavaScript, HTML5, CSS3
 - **Banco de dados:** MySQL
-- **Ferramentas:** Git, GitHub, VS Code
-- **Estudando:** Rust
+- **Ferramentas:** Git, GitHub, Visual Studio Code
+- **Em aprendizado:** Rust
 
-## 📌 Projetos em destaque
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="28" /> Featured Projects
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [Sistema-de-cadastro](https://github.com/iammpedri1/Sistema-de-cadastro) | Sistema de cadastro com DataGridView e CRUD | C# |
-| [CadastroPetShop-2.0](https://github.com/iammpedri1/CadastroPetShop-2.0) | Cadastro de pet shop | C# |
-| [chat-websocket](https://github.com/iammpedri1/chat-websocket) | Chat em tempo real com WebSocket | Rust |
+| [Sistema-de-cadastro](https://github.com/iammpedri1/Sistema-de-cadastro) | Sistema de cadastro com DataGridView e operações CRUD | C# |
+| [CadastroPetShop-2.0](https://github.com/iammpedri1/CadastroPetShop-2.0) | Sistema de cadastro para pet shop | C# |
+| [chat-websocket](https://github.com/iammpedri1/chat-websocket) | Aplicação de chat em tempo real com WebSocket | Rust |
 
-## 📊 Linguagens mais usadas
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="28" /> Most Used Languages
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iammpedri1&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
 </div>
 
-## 📫 Contato
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/E-Mail.png" width="28" /> Get in Touch
 
 <div align="center">
   <a href="mailto:pedroaugustope0@gmail.com"><img src="https://img.shields.io/badge/Gmail-pedroaugustope0%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
