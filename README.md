@@ -20,7 +20,7 @@ Sou estudante de Análise e Desenvolvimento de Sistemas no SENAI e gosto de apre
 ## `<Languages />`
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,js,python,rust,html,css&theme=dark" alt="C#, JavaScript, Python, Rust, HTML e CSS" />
+  <img src="https://skillicons.dev/icons?i=cs,js,rust,html,css&theme=dark" alt="C#, JavaScript, Rust, HTML e CSS" />
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
