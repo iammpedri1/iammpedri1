@@ -4,25 +4,31 @@
 
 # Pedro
 
+**Análise e Desenvolvimento de Sistemas · SENAI**
+
+</div>
+
 ## About Me
 
-Sou estudante de Análise e Desenvolvimento de Sistemas no Senai, com interesse em desenvolvimento web e desktop. Tenho experiência com aplicações CRUD, APIs e bancos de dados relacionais.
+Sou estudante de Análise e Desenvolvimento de Sistemas no SENAI e gosto de aprender criando aplicações úteis. Tenho explorado desenvolvimento web e desktop, APIs e bancos de dados, sempre fortalecendo meus fundamentos com projetos práticos.
+
+Atualmente, estou estudando Rust e aprimorando minhas habilidades de desenvolvimento.
 
 ## Languages
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,js,html,css,rust&theme=dark" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=cs,js,ts,python,rust,html,css&theme=dark" alt="C#, JavaScript, TypeScript, Python, Rust, HTML e CSS" />
 </div>
 
-## Tools
+## Tools & Technologies
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,fastapi&theme=dark" alt="MySQL, Git, GitHub, Visual Studio Code e FastAPI" />
 </div>
 
-## 🗞️ Contact 
+## Contact
 
 <div align="center">
-  <a href="mailto:pedroaugustope0@gmail.com"><img src="https://img.shields.io/badge/Gmail-pedroaugustope0%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://github.com/iammpedri1"><img src="https://img.shields.io/badge/GitHub-iammpedri1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:pedroaugustope0@gmail.com">Email</a> ·
+  <a href="https://github.com/iammpedri1">GitHub</a>
 </div>
