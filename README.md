@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="github-banner.png" width="260" alt="Pedro programando" />
+
 # Olá, eu sou o Pedro 👋
 
 ### Desenvolvedor em formação · C# · JavaScript · Web
@@ -8,7 +10,9 @@
 
 </div>
 
-Sou de Belo Horizonte - MG e estou em transição para a área de tecnologia. Estudo desenvolvimento de software e construo projetos para praticar lógica, POO, APIs e desenvolvimento web. Meu foco atual é **C#** e **JavaScript**, e estou aprendendo **Rust**.
+## 🙋 Sobre mim
+
+Sou de Belo Horizonte - MG e estou em transição para a área de tecnologia. Estudo desenvolvimento de software e construo projetos para praticar lógica, POO, APIs e desenvolvimento web. Meu foco atual é **C#** e **JavaScript**, e estou aprendendo **Rust** 🦀.
 
 ## 🛠️ Tecnologias e ferramentas
 
@@ -19,7 +23,7 @@ Sou de Belo Horizonte - MG e estou em transição para a área de tecnologia. Es
 - **Linguagens:** C#, JavaScript, HTML5, CSS3
 - **Banco de dados:** MySQL
 - **Ferramentas:** Git, GitHub, VS Code
-- **Estudando:** Rust 🦀
+- **Estudando:** Rust
 
 ## 📌 Projetos em destaque
 
@@ -27,17 +31,12 @@ Sou de Belo Horizonte - MG e estou em transição para a área de tecnologia. Es
 |---|---|---|
 | [Sistema-de-cadastro](https://github.com/iammpedri1/Sistema-de-cadastro) | Sistema de cadastro com DataGridView e CRUD | C# |
 | [CadastroPetShop-2.0](https://github.com/iammpedri1/CadastroPetShop-2.0) | Cadastro de pet shop | C# |
-| [atividades-c-](https://github.com/iammpedri1/atividades-c-) | Práticas de C# para treinar POO e API | C# |
+| [chat-websocket](https://github.com/iammpedri1/chat-websocket) | Chat em tempo real com WebSocket | Rust |
 
-## 📊 Estatísticas
+## 📊 Linguagens mais usadas
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=iammpedri1&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iammpedri1&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=iammpedri1&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
 </div>
 
 ## 📫 Contato
